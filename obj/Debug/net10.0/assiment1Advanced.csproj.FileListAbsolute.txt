@@ -1,0 +1,16 @@
+C:\Users\Farah\Desktop\advanced 1\assiment1Advanced\assiment1Advanced\obj\Debug\net10.0\assiment1Advanced.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Farah\Desktop\advanced 1\assiment1Advanced\assiment1Advanced\obj\Debug\net10.0\assiment1Advanced.AssemblyInfoInputs.cache
+C:\Users\Farah\Desktop\advanced 1\assiment1Advanced\assiment1Advanced\obj\Debug\net10.0\assiment1Advanced.AssemblyInfo.cs
+C:\Users\Farah\Desktop\advanced 1\assiment1Advanced\assiment1Advanced\obj\Debug\net10.0\assiment1Advanced.csproj.CoreCompileInputs.cache
+C:\Users\Farah\Desktop\advanced 1\assiment1Advanced\assiment1Advanced\bin\Debug\net10.0\assiment1Advanced.exe
+C:\Users\Farah\Desktop\advanced 1\assiment1Advanced\assiment1Advanced\bin\Debug\net10.0\assiment1Advanced.deps.json
+C:\Users\Farah\Desktop\advanced 1\assiment1Advanced\assiment1Advanced\bin\Debug\net10.0\assiment1Advanced.runtimeconfig.json
+C:\Users\Farah\Desktop\advanced 1\assiment1Advanced\assiment1Advanced\bin\Debug\net10.0\assiment1Advanced.runtimeconfig.dev.json
+C:\Users\Farah\Desktop\advanced 1\assiment1Advanced\assiment1Advanced\bin\Debug\net10.0\assiment1Advanced.dll
+C:\Users\Farah\Desktop\advanced 1\assiment1Advanced\assiment1Advanced\bin\Debug\net10.0\assiment1Advanced.pdb
+C:\Users\Farah\Desktop\advanced 1\assiment1Advanced\assiment1Advanced\obj\Debug\net10.0\assiment1Advanced.dll
+C:\Users\Farah\Desktop\advanced 1\assiment1Advanced\assiment1Advanced\obj\Debug\net10.0\refint\assiment1Advanced.dll
+C:\Users\Farah\Desktop\advanced 1\assiment1Advanced\assiment1Advanced\obj\Debug\net10.0\assiment1Advanced.pdb
+C:\Users\Farah\Desktop\advanced 1\assiment1Advanced\assiment1Advanced\obj\Debug\net10.0\assiment1Advanced.genruntimeconfig.cache
+C:\Users\Farah\Desktop\advanced 1\assiment1Advanced\assiment1Advanced\obj\Debug\net10.0\ref\assiment1Advanced.dll
+C:\Users\Farah\Desktop\advanced 1\assiment1Advanced\assiment1Advanced\obj\Debug\net10.0\assiment.B5956DF0.Up2Date
